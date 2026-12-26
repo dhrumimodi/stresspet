@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+archive/
+data/raw/
+data/my_real_logs.csv
+*.log
