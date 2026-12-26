@@ -14,6 +14,7 @@ The three moods above were captured with the app's demo preview switch.
 
 ![History tab](docs/screenshots/history.png)
 
+
 ## Problem statement
 
 Students often notice stress only when it is already high. Sleep, study load and screen time are easy to track, but hard to connect to how we feel. StressPet turns three daily habits into a simple stress-level estimate, shows trends over time, and gives small suggestions through a friendly virtual pet.
@@ -226,5 +227,6 @@ Stresspet/
 ## Acknowledgements
 
 Dataset: Paul, S. K., Paul, R. R., Miah, A. S. M., Hamid, M. E., Hasan, M. A. F. M. R. (2025). University Student Stress Dataset. Mendeley Data, V1, doi: 10.17632/rc5htd5dfr.1 (CC BY 4.0).
+
 
 
